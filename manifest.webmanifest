@@ -1,0 +1,32 @@
+{
+ "name": "Apprendre",
+ "short_name": "Apprendre",
+ "lang": "fr",
+ "description": "Mes programmes de 30 jours : Reconstruire et Vocabulaire Stiegler.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#f4f4f5",
+ "theme_color": "#f4f4f5",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
